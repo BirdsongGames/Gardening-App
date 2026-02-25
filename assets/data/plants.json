@@ -1,0 +1,39 @@
+[
+  {
+    "id": "1",
+    "name": "Tomato",
+    "type": "Vegetable",
+    "sowIndoors": "6-8 weeks before last frost",
+    "transplant": "After last frost",
+    "harvest": "60-80 days",
+    "spacing": "24-36 inches",
+    "companions": "Basil, Marigold",
+    "description": "Classic garden favorite. Needs full sun and consistent watering.",
+    "image": "https://picsum.photos/id/1015/300/200"
+  },
+  {
+    "id": "2",
+    "name": "Lettuce",
+    "type": "Vegetable",
+    "sowIndoors": "Direct sow",
+    "transplant": "Anytime after frost",
+    "harvest": "30-45 days",
+    "spacing": "6-12 inches",
+    "companions": "Carrots, Radish",
+    "description": "Cool-season crop. Great for succession planting.",
+    "image": "https://picsum.photos/id/102/300/200"
+  },
+  {
+    "id": "3",
+    "name": "Basil",
+    "type": "Herb",
+    "sowIndoors": "6-8 weeks before last frost",
+    "transplant": "After last frost",
+    "harvest": "Continuous",
+    "spacing": "12 inches",
+    "companions": "Tomato, Pepper",
+    "description": "Loves heat. Pinch tops for bushier growth.",
+    "image": "https://picsum.photos/id/133/300/200"
+  }
+  
+]
